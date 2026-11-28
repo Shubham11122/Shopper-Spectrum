@@ -5,6 +5,8 @@ An end-to-end E-Commerce Analytics platform that transforms raw retail transacti
 
 ---
 
+Live Dashboard : https://shopper-spectrum-6yr4.streamlit.app/
+
 ## 📌 Project Overview
 
 Shopper Spectrum helps businesses understand customer purchasing behavior and make data-driven decisions by combining:
